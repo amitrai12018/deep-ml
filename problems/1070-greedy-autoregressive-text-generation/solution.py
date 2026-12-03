@@ -7,6 +7,7 @@ def generate_greedy(model, idx: list, max_new_tokens: int, context_size: int) ->
 
         # 2. Get model predictions
         logits = model(idx_cond)
+        # print(logits.shape)
 
         # 3. Select logits at the last time step
         logits = logits[:, -1, :]
