@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:49:13.600Z",
+  "generated_at": "2026-12-07T14:07:45.624Z",
   "items": {
     "problem:39": {
       "kind": "problem",
@@ -1403,6 +1403,19 @@
       "last_pushed_at": "2026-12-07T10:49:11.667Z",
       "language": "python",
       "lines": 56
+    },
+    "problem:486": {
+      "kind": "problem",
+      "id": "486",
+      "title": "Adaptive KL-Penalized Reward Shaping for RLHF",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/486",
+      "path": "problems/0486-adaptive-kl-penalized-reward-shaping-for-rlhf",
+      "first_solved_at": "2026-12-07T14:07:43.319Z",
+      "last_pushed_at": "2026-12-07T14:07:43.319Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
