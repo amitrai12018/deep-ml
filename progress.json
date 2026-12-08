@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:21:22.053Z",
+  "generated_at": "2026-12-08T15:41:05.479Z",
   "items": {
     "problem:39": {
       "kind": "problem",
@@ -1429,6 +1429,19 @@
       "last_pushed_at": "2026-12-08T15:21:19.909Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:1035": {
+      "kind": "problem",
+      "id": "1035",
+      "title": "Multi-turn Chat History Prompt Construction (Qwen3 Template)",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1035",
+      "path": "problems/1035-multi-turn-chat-history-prompt-construction-qwen3-template",
+      "first_solved_at": "2026-12-08T15:41:03.887Z",
+      "last_pushed_at": "2026-12-08T15:41:03.887Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
