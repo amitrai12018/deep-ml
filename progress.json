@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:41:05.479Z",
+  "generated_at": "2026-12-09T06:05:49.482Z",
   "items": {
     "problem:39": {
       "kind": "problem",
@@ -1442,6 +1442,19 @@
       "last_pushed_at": "2026-12-08T15:41:03.887Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:1066": {
+      "kind": "problem",
+      "id": "1066",
+      "title": "Mask Instruction Tokens for Loss Computation",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1066",
+      "path": "problems/1066-mask-instruction-tokens-for-loss-computation",
+      "first_solved_at": "2026-12-09T06:05:19.684Z",
+      "last_pushed_at": "2026-12-09T06:05:19.684Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
