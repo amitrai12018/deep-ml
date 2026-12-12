@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**115** solved · 95 problems · 0 labs · 20 math · 0 intuition
+**116** solved · 96 problems · 0 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -53,6 +53,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2025-04-16 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Mean Squared Error from Scratch](https://www.deep-ml.com/problems/1228) | easy | 2026-11-25 | [solution](problems/1228-mean-squared-error-from-scratch) |
 | [Monte Carlo Estimate of the Reverse KL Between Two Token Distributions](https://www.deep-ml.com/problems/2398) | easy | 2026-11-28 | [solution](problems/2398-monte-carlo-estimate-of-the-reverse-kl-between-two-token-distributions) |
+| [Multi-Turn SFT Loss Masks and Conversation Unrolling](https://www.deep-ml.com/problems/2060) | easy | 2026-12-12 | [solution](problems/2060-multi-turn-sft-loss-masks-and-conversation-unrolling) |
 | [Optimal Policy Extraction from Q-Values](https://www.deep-ml.com/problems/466) | easy | 2026-08-30 | [solution](problems/0466-optimal-policy-extraction-from-q-values) |
 | [Pass@k and Majority Voting Evaluation Metrics](https://www.deep-ml.com/problems/226) | easy | 2026-06-14 | [solution](problems/0226-pass-k-and-majority-voting-evaluation-metrics) |
 | [Phi Transformation for Polynomial Features](https://www.deep-ml.com/problems/84) | easy | 2026-03-26 | [solution](problems/0084-phi-transformation-for-polynomial-features) |
