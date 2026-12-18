@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**116** solved · 96 problems · 0 labs · 20 math · 0 intuition
+**117** solved · 97 problems · 0 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -104,6 +104,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multi-turn Chat History Prompt Construction (Qwen3 Template)](https://www.deep-ml.com/problems/1035) | medium | 2026-12-08 | [solution](problems/1035-multi-turn-chat-history-prompt-construction-qwen3-template) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-10-04 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Quantization Quality Check: KL Divergence and Top-1 Agreement](https://www.deep-ml.com/problems/1437) | medium | 2026-11-28 | [solution](problems/1437-quantization-quality-check-kl-divergence-and-top-1-agreement) |
+| [Reward Model Loss from Pairwise Human Preferences](https://www.deep-ml.com/problems/484) | medium | 2026-12-18 | [solution](problems/0484-reward-model-loss-from-pairwise-human-preferences) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-03-27 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2025-04-28 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 | [Temperature Sampling](https://www.deep-ml.com/problems/378) | medium | 2026-11-26 | [solution](problems/0378-temperature-sampling) |

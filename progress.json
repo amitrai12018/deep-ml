@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:47:11.611Z",
+  "generated_at": "2026-12-18T08:25:11.031Z",
   "items": {
     "problem:39": {
       "kind": "problem",
@@ -1468,6 +1468,19 @@
       "last_pushed_at": "2026-12-12T05:47:08.190Z",
       "language": "python",
       "lines": 49
+    },
+    "problem:484": {
+      "kind": "problem",
+      "id": "484",
+      "title": "Reward Model Loss from Pairwise Human Preferences",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/484",
+      "path": "problems/0484-reward-model-loss-from-pairwise-human-preferences",
+      "first_solved_at": "2026-12-18T08:25:08.536Z",
+      "last_pushed_at": "2026-12-18T08:25:08.536Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
