@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:25:11.031Z",
+  "generated_at": "2026-12-22T19:53:52.468Z",
   "items": {
     "problem:39": {
       "kind": "problem",
@@ -1481,6 +1481,19 @@
       "last_pushed_at": "2026-12-18T08:25:08.536Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:2063": {
+      "kind": "problem",
+      "id": "2063",
+      "title": "Llama 2 Margin Loss for Reward Models",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2063",
+      "path": "problems/2063-llama-2-margin-loss-for-reward-models",
+      "first_solved_at": "2026-12-22T19:53:49.719Z",
+      "last_pushed_at": "2026-12-22T19:53:49.719Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
